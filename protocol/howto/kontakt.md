@@ -24,6 +24,10 @@
   re-measure it.
 - All four slots must be in the SAME state. Before measuring, check velocity 24 against 127 on each slot.
 
+- **A cloned Kontakt track is not proven by its name (2026-11-10, piece 7 §143):** piece 4’s piano arrived with ONE slot on channel 1 and
+  a plucked-piano slot on channel 2 at no useful volume — no curve copies at all; a shaped note played nothing for three weeks. Probe
+  channels 1 … 4 of every Kontakt track at the first sound (`rack_alive.js`); `curve_slots.lua` is his hand, inside Kontakt.
+
 ## 3 · Articulations
 
 - **Xsample:** CC0 selects the preset, CC0 = the preset's number − 1, sent before every note.

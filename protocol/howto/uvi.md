@@ -58,3 +58,23 @@
 ports (4.1, the `b` port if the count asks) → the tracks (`build_rack.js` clones a loaded instance from an earlier rack; a new
 instrument is a bare track, the bridge inserts UVIWorkstation) → **his loads** → the state read (`uvi_state.js info`) → the curve
 copies cloned → **Dynamic Amount 1.00 on every part the piece plays** → `apply_uvi_parts.js` → the first sound → the card (5).
+
+## 7 · A pushed state needs the plugin's reload (2026-11-10, piece 7 §143)
+
+- `SetTrackStateChunk` stores the state; a LARGE instance (Prepared Piano 2, 15 MB of XML) kept PLAYING its old one — its parts answered
+  on their old channels while Reaper's chunk said the new. `TrackFX_SetOffline(tr, 0, true)` then `false` re-instantiates it from the
+  stored state. `uvi_state.js` does the cycle on every push now. Then WAIT: a reloaded instance answers nothing for some seconds.
+- What a clone carries that the new piece may not want: the part's OUTPUT pair (`OutputName` — piece 4 had its flute pizzicato on `Out 2`,
+  silent on the main bus) and the part's MIDI CHANNEL (the prepared piano's 3 · 4 · 5). `uvi_state.js set-output` · `tools/uvi_set_channel.js`.
+  Read `info` against the recipe before the first sound.
+
+## 8 · A keyswitch preset, split into one-layer parts (2026-11-10, piece 7 §144)
+
+- An SI2 KS preset is ONE program with several LAYERS (Flute FX KS: Jet Whistle C1 · Key Click C#1 · Tongue Ram D1), a script choosing on
+  the red keys. His standard — every articulation on its own channel, no keyswitch — is met as text: `tools/uvi_split_ks.js` clones the
+  loaded program onto free parts (across instances too), bypasses AND mutes every layer but one in each, renames the clone
+  "<preset> - <layer>" so `apply_uvi_parts.js` places the technique by name; the recipe drops `ks`.
+- The position of the live layer that sounds is NOT understood: the flute's program played its live layer FIRST (original order), the
+  sax's Slap Modes only LAST (`--move-last`). Try the original order, probe after the instance has settled, then `--move-last`. A dead
+  clone is emptied with `tools/uvi_empty_part.js` (a dead clone WITH a name is what `apply_uvi_parts.js` would place on).
+- The proof is the meter's fingerprint where there is one (the jet whistle's swell); where three slaps read alike, his ear says which.

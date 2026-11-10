@@ -44,6 +44,11 @@
 - **A silent test is not a diagnosis.** Ask Reaper what MIDI it received (`MIDI_GetRecentInputEvent`) before
   blaming the plugin; check the key is inside the instrument's mapped range.
 
+- **THE ALIVE MAP comes first (2026-11-10, piece 7 §144):** `tools/rack_alive.js` — every port, every channel that could hold a voice,
+  one note each, the receiving track’s peak, to `probes/rack_alive/latest.md`; `artic_probe.js --track "<name>"` where several tracks
+  share a port (the piano’s four, the percussion). One note per track passed a piano with no curve copies and two silent parts.
+  Items 3 s apart or more, and never straight after a push (the meter’s two lessons, piece 7 §144).
+
 ## 5 · The first sound from the composer score
 
 - `tools/build_first_sound.js` → a save with one note on every TRACK. He plays it in his Chrome.
