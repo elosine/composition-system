@@ -19,6 +19,7 @@
 | 6 | `septet_LGMF_2026` | _Recombination_, the Lake George septet | `33ba534` |
 | 7 | `decibel_TENOR_2026` | the Decibel piece, *Approaching* — the protocol's FIRST RUN (v1); done 2026-10-20, to be submitted when the TENOR call opens; its `docs/HARVEST.md` (H6-1 … H6-62) | `9796edd` (2026-10-20) |
 | 8 | `switch_2026` | the Switch~ piece — the protocol's SECOND RUN (v1, by piece 7's register → v2); its start done 2026-10-23 (containers 2 … 6); the knowledge base's first page `docs/INSTRUMENTS_READOUT.md` | the start's close, 2026-10-23 |
+| — | `xenakis-competition-2027` | *Zitterbewegung*, fixed media, 8 channels with a stereo version, 10′31″, for the Iannis Xenakis competition — the protocol run LEAN on v2 (containers 1 · 2 · 3 · 8); finished 2026-12-06; no number in the lineage (his to say); its closing harvest `docs/HARVEST_CLOSE.md` (HX-1 … HX-56); private | its close, 2026-12-06 |
 
 *The composer's numbers since 2026-10-11 are ONE LOWER from the tubas on (3 the tubas · 4 *Scattered Substance* · 5 *Recombination* · 6 *Approaching* · 7 the Switch~ piece); this table keeps the old numbers until his word.*
 
@@ -27,7 +28,7 @@ Beside them: `composition-planning-and-notes` (the composer's planning lists) ·
 
 ## The protocol
 
-- **The new-piece protocol, v2** — here: `protocol/NEW_PIECE_PROTOCOL.md` · refreshed 2026-10-23 (the two runs' lessons as dated entries; 10.0 of the Switch~ piece's start) · used by every new piece's start.
+- **The new-piece protocol, v2** — here: `protocol/NEW_PIECE_PROTOCOL.md` · refreshed 2026-12-06 (the Xenakis piece's entries, a fixed-media run; no version declared) · before that 2026-10-23 (the two runs' lessons as dated entries; 10.0 of the Switch~ piece's start) · used by every new piece's start.
   The record of its drafting: `septet_LGMF_2026/docs/plans/NEW_PIECE_PROTOCOL.md` (frozen) and its RUNNING_LOG §786 … §798.
 - **The harvest's template** — here: `protocol/HARVEST_TEMPLATE.md` · refreshed 2026-10-03 · used at a piece's close (step 1).
   Its first run: `septet_LGMF_2026/docs/HARVEST.md` @ `33ba534`.
@@ -97,6 +98,16 @@ piece #5 (the harvest's H-33). **The one piece-neutral copy of each is not made 
 - the rack and the render: `RACK_SETTINGS.md` · `SAMPLER_QUIRKS.md` · `REAPER_CONTROL.md` · `RENDER.md` · `NAMING.md`
 - the notation: `NOTATION_STANDARDS.md` (the history) · `NOTATION_WORKFLOW.md` · `NOTATION_IDENTITY.md` · `GLYPH_SIZING.md` · `TRILL_NOTATION_SPEC.md`
 
+**The tools of made sound (fixed media and electronics), in `xenakis-competition-2027/docs/` at its close of 2026-12-06** — piece-neutral copies not made:
+
+- the map from his words to settings: `SOUND_VOCABULARY.md` · the five techniques: `TECHNIQUES.md`
+- the workshops: `GRANULAR_WORKSHOP.md` (`corpus/granular_stem.py`) · `CM_RECIPES.md` (the carrier and modulator page, `corpus/cm_page.html` · `cm_make.js`) · the curtain's pages (`corpus/curtain_four.html` · `curtain_fx.html` · `curtain_rise_end.html`) · the boomerang (`corpus/boomerang.html` · `boomerang_arr.html`) · `BEATING_TOOL.md` · `PHASE_TOOL.md` · `TUPLET_WORKSHOP.md`
+- the waveform toolkit and the template for every page: `WAVEKIT.md` (`corpus/wavekit.js`) · the pages: `PAGES.md`
+- the composer score for electronics: `COMPOSER_SCORE_ELECTRONICS.md`
+- the materials: `MATERIALS_PROVENANCE.md` · `BANKED_FILES.md` (`bank/granular/kept.json`) · `SESSIONS_PLAN.md` (the sessions library on H:)
+- space, the ring of 8: `bank/space.json` · `tools/cm_bank.js --ring` · `tools/curtain_ring_hold.js` · `curtain_ring_fx.js` · `boomerang_ring.js` · `curtain_opening.js --ring` · `space8_render.ps1`
+- the submission set: `submission-source/build.js` (NOT in git; on his machine only)
+
 ## The instrument knowledge base
 
 *The shelf is not opened yet* — the protocol's 9.5, filled when the composer takes up his flags (4.9 · 5.10). Its seeds:
@@ -117,4 +128,4 @@ piece #5 (the harvest's H-33). **The one piece-neutral copy of each is not made 
 
 ## The backlog
 
-- **The standing "later" list** — here: `BACKLOG.md` · refreshed 2026-10-23 (from #6's harvest, H-36 … H-47; from piece 6 *Approaching*'s, H6-46 … H6-53) · read at each harvest
+- **The standing "later" list** — here: `BACKLOG.md` · refreshed 2026-12-06 (from #6's harvest, H-36 … H-47; from piece 6 *Approaching*'s, H6-46 … H6-53; from the Xenakis piece's, HX-20 … HX-48) · read at each harvest

@@ -145,6 +145,11 @@ them as what step 1 reads; nothing new to do during the piece.
 - *1.1 · 1.2 — 2026-10-23:* if the last piece did not close with a harvest, THE NEXT PIECE'S START RUNS IT, in the last piece's repo, from that piece's session or its own ("do it here"); the IDs carry the piece's number (`H6-N` for piece 6) so they never collide with piece 5's `H-N`, which this file cites. A piece "done but not submitted" is harvested; its 10.1 and the backlog refresh wait for its close.
 - *1.1 — 2026-10-23:* the sources gain the last piece's `PROTOCOL_DEVIATIONS.md` (its "for v2" lines are the next run's steps — H6-1) and its `tools/port/` (the port's own scripts are the template — H6-7).
 
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *1 — 2026-11-24:* A LEAN START takes a SHORT harvest for the port only (each thing of the named sources: take or leave), when the last piece is not closed and its own harvest is not due. It may name several source repos; its IDs still carry the piece's mark.
+- *1 — 2026-12-06:* A CLOSING HARVEST MAY BE RUN AT THE PIECE'S OWN END, at his word, without waiting for the next start. Where the start's short harvest holds `docs/HARVEST.md`, the closing one is `docs/HARVEST_CLOSE.md` with its own ID prefix.
+- *1.2 — 2026-12-06:* when the NEXT piece is of another kind than the one closing (here: no electronics after a fixed-media piece), "take now" is split in two: what any next piece takes, and what waits FOR THE NEXT PIECE OF THIS KIND. The second part goes to the backlog under that name, not as a vague "later".
+
 ---
 
 ## 2. The repo and its kit — `written 2026-10-03` (agreed with him, RUNNING_LOG §788 · §789)
@@ -210,6 +215,17 @@ new repo starts with none — the cross-piece ones move to his user-level CLAUDE
 - *2.4 — 2026-10-20:* DYNAMICS_LAW and VERIFICATION_RECIPE are on the kit's list (re-pointed at 3.3); the last piece's AI MEMORY FOLDER is copied whole into the new repo's (2.8's lesson, piece 6: two notes newer than the move were missed).
 - *2.5 — 2026-10-20:* the gathering of the piece's scattered notes (the sketch pad's "carried" section, from every repo where a note for it was made) is a named step, done FIRST if he asks to see them.
 - *2.6 — 2026-10-20:* the `<prev>-<port>` launch entry only if the previous piece is unfinished, and at 3.3 (`launch.json` arrives with the code).
+
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *whole — 2026-11-24:* THE PROTOCOL HAS RUN ON A FIXED-MEDIA PIECE: containers 1 · 2 · 3 and 8 only (8 in a new shape); 4 · 5 · 6 · 7 not run (no instrument, no calibration, no notation).
+- *2.1 — 2026-11-24:* no profile is written when a plan agreed before the repo existed already says what the piece is; the plan is carried byte for byte and his additions appended.
+- *2.2 — 2026-11-24:* for a call with rules about anonymity the question "public or private" comes BEFORE the push rule; nothing is pushed until it is answered.
+- *2.3 — 2026-11-24:* the names of a piece without Reaper, MIDI or a package are the folder, ONE port and the note prefixes. The lineage number is his to say and may stay open.
+- *2.4 · 2.5 — 2026-11-24:* THE LEAN KIT WORKED for a whole piece: CLAUDE · README · PROJECT_JOURNAL · PLAN · RUNNING_LOG · COMPOSITION_NOTES · the deviations register. NOT made and not missed: PLANNER · NITS · SWEEP_LIST · PERFORMANCE_NOTES; no method doc carried (his user-level CLAUDE.md and skills carry them). The price: there is no NITS to harvest, so the journal's "rules learned" and "known, not fixed" lists must be kept.
+- *2.5 — 2026-11-24:* a note gathered from another repo is COPIED, not moved, when the rule is "never work in another repo's tree".
+- *2.5 — 2026-12-06 (HX-1):* ONE place says where the piece stands. The state line in `CLAUDE.md` was kept current to the day while journal §2's START HERE stood still for six days. Refresh §2 at every checkpoint, or let the state line be the only one.
+- *2 — 2026-12-06 (HX-2 · HX-3):* THE WORKING SHAPE OF A PAGE made for him is part of the kit: SPACE plays and stops from the cursor whatever has the focus · nothing plays by itself · a stop button · the work survives a reload · a named state save · ESC clears a selection. A page is tested in the AI's own browser, never his; its handles sit on `window.__…` so a test drives it without the mouse; a page's notes file is never written by a tool. The template: `xenakis-competition-2027/docs/WAVEKIT.md` § THE TEMPLATE FOR EVERY NEW PAGE.
+- *2 — 2026-12-06 (HX-4 · HX-5):* long one-line page code is patched by a script written to a file and compiled in node first; no `//` inside a one-line patch; an append follows the file's own line ending. AMERICAN SPELLING in everything written for him or in his name.
 
 ---
 
@@ -337,6 +353,11 @@ and saves — not plays, not notates.
 - *3.10 — 2026-10-20 (D9 of piece 7):* THE ROLES HELPER IS NOT CODE: the role IS the one lookup every module already makes (`TRACKS.findIndex(t => t.instKey === 'piano')`, 33 sites); the profile's roles line names it; the three fallbacks are set at 3.3 kind C. A helper only if a role becomes a palette property.
 - *3 (the engine's take) — 2026-10-20 (D8 of piece 7):* for a piece copied from an ELECTRONICS piece the engine's take (`live-electronics-system/docs/TAKE.md` step 1) is a step of container 3 BETWEEN 3.4 AND 3.5 — `score/server.js` requires the engine's relay at start; the seams come WITH the copy; `electronics/` is OFF the byte copy (H6-9).
 
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *3.1 — 2026-11-24:* a SMALL copy is one written list taken by `git archive` from the source's commit; the copy is committed UNEDITED with the blob-hash proof, and every edit comes in a second commit.
+- *3 — 2026-11-24:* a harvest's "leave" may not hold at the copy: 67 instrument modules were copied because the page boots only with them. They come out one group at a time, the page loaded after each. About 17,000 lines of dead instrument code still sit in that piece's `score/public/composer.html`.
+- *3 — 2026-12-06 (HX-20 · HX-21):* an engine edited inside a piece under a call is NOT pushed to its public repo until he says the competition is over. Offline SuperCollider starts a rendered file 832 samples late; one engine at a time on the machine.
+
 ---
 
 ## 4. The instruments — `written 2026-10-03` (agreed with him, RUNNING_LOG §792; his flag LG-344 in 4.9)
@@ -443,6 +464,9 @@ the loads · the screenshots; everything that is text is the AI's):*
 - *4.6 — the first sound becomes THE ALIVE MAP:* `tools/rack_alive.js` — every port, every channel that could hold a voice, one note each, the receiving track's peak (`artic_probe.js` behind it, metering a track BY NAME where several share a port). One note per TRACK had passed a Kontakt instance with no curve copies, a dead plucked-piano instance and two silent prepared-piano parts. Then every recipe technique probed once (`artic_probe.js`): a preset that reads nothing is not placed.
 - *4.2 · 4.3 — the percussion whole at the start:* every instrument the CALL names gets its track at 4.2 — cloned as text where any earlier rack holds it (`build_rack.js --emit-src` → `tools/set_track_chunk.js`), his load where none does; a Spitfire instance inserted empty is NOT empty (it comes up with the plugin's last preset) — read it back before trusting the name.
 - *4.7 — the meter's two lessons:* align the readings on the item nearest the player's start, never on "the first sound is item 1" (dead leading channels shift every reading); never probe straight after a push (a reloaded instance answers nothing for seconds).
+
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *4 (not in the protocol until now) — 2026-11-24 (HX-11 · HX-24):* A FIXED-MEDIA PIECE'S CONTAINER 4 IS ITS MATERIALS. Before the copy, `docs/MATERIALS_PROVENANCE.md` traces every material of the source to his words and recipes and says how more is made. With it travel the bank (each sound with its recipe) and the sound vocabulary (his words → the settings).
 
 ---
 
@@ -614,6 +638,9 @@ goes to `MORPH_NOTES` §4.
 - **7.7 1k, the morph's peaks against the sequence** — into `MORPH_NOTES.md` §4 for the revision. `todo`.
 - **7.8 The data checklist written once** from `palette_check`'s nine tables and the banks' key sets. `todo`.
 - **7.9 Written into the protocol** — this section. ☑ 2026-10-03.
+
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *7 — 2026-12-06 (HX-25 · HX-26):* for made sound HE HEARS FINISHED FILES, never dials; his words are mapped to settings in a vocabulary kept the same turn (`docs/SOUND_VOCABULARY.md` there); the flow of the electronic sound is read from his own playing. The workshops made in that piece are listed in the home's `BACKLOG.md` under "for the next piece with electronics" and in `INDEX.md`.
 
 ---
 
@@ -799,6 +826,13 @@ before the lock; a change after it is the whole loop.
   page's own `--w` / `--frame`), carried with the engine (3); the protocol's reference names them. ☑ exist 2026-10-03.
 - **8.12 Written into the protocol** — this section. ☑ 2026-10-03.
 
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *8.0 — 2026-12-06 (HX-7):* READ THE CALL'S OWN RULES PAGE AT THE START of the deliverables work, not a summary of it. That piece was kept anonymous for two weeks on a summary line, while the call asks for his name in the zip and anonymizes itself; and the call's list (a stereo version, a file a channel, a routing sheet, the receipt) shapes the masters.
+- *8 — 2026-12-06 (HX-8):* THE SUBMISSION SET IS A BUILT FOLDER: one folder that becomes the zip, named as the call says; its PDFs written as HTML and printed by Chrome headless (`submission-source/build.js` there, not in git: his address); the zip made and TESTED by script; every file checked against the call before it goes. The folder, the zip and the builder's output stay out of git.
+- *8 — 2026-12-06 (HX-9):* HIS STANDARD FOR A FINAL DRAFT of fixed media: the first sound 2 s after the start · 3 to 4 s after the last sound · 24 bit asked of EVERY tool (a mix tool wrote 16 bit until told) · no sample at full level · no tags in the files.
+- *8 — 2026-12-06 (HX-10):* a folder in his Drive per competition for papers, receipts and screenshots of the form, numbered so they sort, with a "FINAL SUBMISSION" folder inside. The Drive connector takes a file by reference up to 10 MB; a larger file is his hand.
+- *8 — 2026-12-06 (HX-35 · HX-36):* SPACE IS MADE AS EACH MATERIAL IS MADE, not at the end. A stereo file copied onto two of eight speakers is a stand-in and is called one at once. The layout is data (`bank/space.json` there).
+
 ---
 
 ## 9. The collation — `written 2026-10-03` (the goal agreed with him, RUNNING_LOG §797; the steps the AI's)
@@ -880,6 +914,11 @@ the manifest are Fable's work; the gathering and the index Opus's, from written 
 - *9.5 — 2026-10-20:* the knowledge base's FIRST PAGE exists — piece 7's `docs/INSTRUMENTS_READOUT.md` (4.0's read-out); the how-to pages gain `uvi.md`.
 - *9.6 — 2026-10-23:* piece 6's eight LATER items (H6-46 … H6-53) in `BACKLOG.md`.
 
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *9.1 — 2026-12-06:* `INDEX.md` has the Xenakis piece's row and its reusable things (the sound vocabulary, the techniques, the waveform toolkit, the workshops, the ring of 8, the submission builder).
+- *9.3 — 2026-12-06 (HX-29):* the waveform toolkit `corpus/wavekit.js` is SYSTEM, not piece: a candidate member of the manifest, its piece-neutral home not named yet.
+- *9.6 — 2026-12-06:* `BACKLOG.md` has that piece's 18 things "for the next piece with electronics" (HX-20 … HX-37) and its 9 LATER items (HX-40 … HX-48).
+
 ---
 
 ## 10. The protocol's upkeep — `written 2026-10-03` (the goal agreed with him, RUNNING_LOG §798; the steps the AI's)
@@ -947,6 +986,10 @@ done with 9.9, when the home is made.
 **— v2 entries, 2026-10-23:**
 - *10.0 — 2026-10-23:* THE WRITE-BACK WAS SKIPPED ONCE (piece 6's start closed without it; its register held ~25 "for v2" lines for sixteen days, and piece 7's start ran by them — H6-1). For v2 the rule: 10.0 is the LAST STEP OF THE START, before the first music; a start is not "done" without it. Both runs' registers are written back here, 2026-10-23, in one sitting (piece 7's RUNNING_LOG §25).
 - *10.3 — 2026-10-23:* **v2 declared** — the header line.
+
+**— entries of 2026-12-06 (the Xenakis piece *Zitterbewegung*, `xenakis-competition-2027`: a FIXED-MEDIA piece, run LEAN on v2; from its register `docs/PROTOCOL_DEVIATIONS.md` and its closing harvest `docs/HARVEST_CLOSE.md`, `HX-N`; his read "yes as proposed"):**
+- *10.0 — 2026-12-06 (HX-12):* THE WRITE-BACK AT THE END OF THE START WAS SKIPPED AGAIN (the Xenakis piece, started 2026-11-24): the home held no line of it until its close, twelve days later. The register's twenty lines are written back today with the closing harvest. A lean start still owes its 10.0.
+- *10.3 — 2026-12-06:* NO VERSION DECLARED for these entries: the scope of a bump is his.
 
 ---
 
