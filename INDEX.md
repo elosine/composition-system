@@ -19,7 +19,7 @@
 | 6 | `septet_LGMF_2026` | _Recombination_, the Lake George septet | `33ba534` |
 | 7 | `decibel_TENOR_2026` | the Decibel piece, *Approaching* — the protocol's FIRST RUN (v1); done 2026-10-20, to be submitted when the TENOR call opens; its `docs/HARVEST.md` (H6-1 … H6-62) | `9796edd` (2026-10-20) |
 | 8 | `switch_2026` | the Switch~ piece — the protocol's SECOND RUN (v1, by piece 7's register → v2); its start done 2026-10-23 (containers 2 … 6); the knowledge base's first page `docs/INSTRUMENTS_READOUT.md` | the start's close, 2026-10-23 |
-| — | `xenakis-competition-2027` | *Zitterbewegung*, fixed media, 8 channels with a stereo version, 10′31″, for the Iannis Xenakis competition — the protocol run LEAN on v2 (containers 1 · 2 · 3 · 8); finished 2026-12-06; no number in the lineage (his to say); its closing harvest `docs/HARVEST_CLOSE.md` (HX-1 … HX-56); private | its close, 2026-12-06 |
+| — | `xenakis-competition-2027` | *Zitterbewegung*, fixed media, 8 channels with a stereo version, 10′31″, for the Iannis Xenakis competition — the protocol run LEAN on v2 (containers 1 · 2 · 3 · 8); finished and SUBMITTED 2026-12-06; no number in the lineage (his to say); its closing harvest `docs/HARVEST_CLOSE.md` (HX-1 … HX-56); private | its close, 2026-12-06 |
 
 *The composer's numbers since 2026-10-11 are ONE LOWER from the tubas on (3 the tubas · 4 *Scattered Substance* · 5 *Recombination* · 6 *Approaching* · 7 the Switch~ piece); this table keeps the old numbers until his word.*
 
