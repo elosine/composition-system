@@ -13,5 +13,6 @@
 | [spitfire-aro.md](spitfire-aro.md) | Spitfire's own plugin — Abbey Road Orchestra Percussion |
 | [measuring.md](measuring.md) | the loudness run: the card, the trims, the dynamics curves |
 | [uvi.md](uvi.md) | UVI Workstation — IRCAM Solo Instruments 2, Prepared Piano 2: parts, the `b` instance, the loads, the state as text, the Dynamic Amount dial |
+| [sine.md](sine.md) | SINE, Orchestral Tools' player (Phoenix Orchestra): the load, a channel per articulation, loudness, the first sound. Opened 2026-12-07 by the HCYCO piece; not yet measured |
 
 **UVI written 2026-10-20** at the Switch~ piece's container 4 (the harvest's H6-24), from `septet_LGMF_2026` RUNNING_LOG §20 … §23 · §56 · §85 and piece 4's flute.
