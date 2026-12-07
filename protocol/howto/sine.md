@@ -36,8 +36,10 @@
   for the whole channel **(not measured)**.
 - Also there: a Volume dial per articulation · Dyn tab: Volume Range, Niente (the lowest value is silence), Soft
   Low Layer, a cut-off filter that follows the dynamic.
-- Many Phoenix patches hold ONE recorded dynamic layer. What velocity or the controller then does to the level
-  **(not measured)**.
+- Many Phoenix patches hold ONE recorded dynamic layer. MEASURED on the sheng (HCYCO RUNNING_LOG §22): the mod wheel (CC1) does
+  nothing there; **expression (CC11) and volume (CC7) set the level and can be moved back**; velocity sets a short note's level.
+- An instrument is POLYPHONIC; "Sustains + LEG" is one voice; **the SAME pitch twice on one channel does not stack** (§23) — a
+  unison needs a second copy of the track.
 
 ## 5 · Round robin, legato
 
@@ -49,7 +51,15 @@
 
 - The controller map and the key switches are saved PER WINDOW, inside the Reaper project. A preset can be saved
   from the header (the disk icon).
-- So a track set up once is CLONED with its state (rack.md § 2). Whether the state reads as text **(not looked at)**.
+- So a track set up once is CLONED with its state (rack.md § 2).
+- **THE STATE READS AS TEXT** (found 2026-12-07, HCYCO RUNNING_LOG §29): the plugin's blob in the track chunk is base64 over
+  plain JSON. `tools/sine_state.js list` prints what every SINE window holds — each articulation's title, its MIDI channel, its
+  real key range, the recorded dynamic layers, the round robins, legato, the crossfade controller. READ ONLY; writing is not tried.
+- **So never ask him what he loaded, and never assume the maker's list:** read it. `tools/rack_sweep.js` plays the middle key of
+  every loaded articulation and writes the address table (`bank/phoenix_address.json`).
+- Orchestral Tools' C3 is MIDI 60.
+- A seventeenth articulation does NOT go to "Omni" by itself; it can land on channel 1 beside the first. Read the state after a load.
+- A percussion patch has empty keys; the middle of its range may be silent. Map its keys one by one.
 
 ## 7 · The first sound
 
